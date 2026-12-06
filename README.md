@@ -32,7 +32,7 @@
 ###
 
 - Sou estudante de engenharia de software na Universidade Católica do Salvador!
-- 6°semestre 
+- 7°semestre 
 
 
 
