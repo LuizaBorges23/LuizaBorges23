@@ -48,22 +48,6 @@ I enjoy working across the whole life cycle of a system: understanding the busin
   </a>
 </div>
 
-```javascript
-const luiza = {
-    pronouns: "She" | "Her",
-    askMeAbout: ["web dev", "tech"],
-    technologies: {
-        frontEnd: {
-            js
-            css
-            html
-        },
-        backEnd: ["Java", "C#", C, C++],
-        databases: ["Sql", "oracle"],
-    }
-};
-```
-
 <img data-importer="snake" src="https://raw.githubusercontent.com/LuizaBorges23/LuizaBorges23/snake-output/snake.svg" alt="Snake animation" />
 
 ###
