@@ -18,12 +18,37 @@
 </div>
 
 ###
+## 🇧🇷 Português
 
-- Sou estudante de engenharia de software na Universidade Católica do Salvador!
-- 7°semestre 
+# Olá, eu sou a Maria Luiza! 👋
 
+Estudante de **Engenharia de Software** na UCSAL (Salvador – BA) e estagiária de **Desenvolvimento Full Stack** na Juscalculos.
 
+Gosto de trabalhar no ciclo completo de um sistema: entender a regra de negócio, construir APIs no back-end e criar interfaces responsivas e fáceis de usar. Hoje estou me aprofundando em **Inteligência Artificial e aprendizado de máquina**.
 
+### 🚀 Sobre mim
+
+- 💼 Estagiária de desenvolvimento na **Juscalculos**: APIs RESTful, regras de negócio jurídicas e financeiras, front-end responsivo 
+- 🎓 Engenharia de Software na **UCSAL** (2024 – 2027)
+- 🏭 Membro da **Fábrica de Software** e da **Liga Acadêmica de Computação/Software** da UCSAL
+- 🌎 Inglês B2
+
+## 🇺🇸 English
+
+# Hi, I'm Maria Luiza! 👋
+
+**Software Engineering** student at UCSAL (Salvador, Brazil) and **Full Stack Development** intern at Juscalculos.
+
+I enjoy working across the whole life cycle of a system: understanding the business rules, building back-end APIs, and creating responsive, easy-to-use interfaces. I'm currently diving deeper into **Artificial Intelligence and machine learning**.
+
+### 🚀 About me
+
+- 💼 Development intern at **Juscalculos**: RESTful APIs, legal and financial business rules, responsive front-end
+- 🎓 Software Engineering at **UCSAL** (2024 – 2027)
+- 🏭 Member of UCSAL's **Software Factory** and **Academic League of Computing/Software**
+- 🌎 Portuguese (native) · English (B2)
+
+- [Portfolio](https://luizaborges23.github.io/Portfolio---Maria-Luiza/)
 
 ```javascript
 const luiza = {
