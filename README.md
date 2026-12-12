@@ -53,7 +53,9 @@ const luiza = {
 };
 ```
 
+<img data-importer="snake" src="https://raw.githubusercontent.com/LuizaBorges23/LuizaBorges23/snake-output/snake.svg" alt="Snake animation" />
 
+###
 
 
 
