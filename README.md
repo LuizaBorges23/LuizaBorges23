@@ -1,4 +1,4 @@
-<h2 >Olá 👋! Meu nome é Maria Luiza Borges </h2>
+<h2 >Olá ! Meu nome é Maria Luiza Borges </h2>
 
 ###
 <h3> 💻 Tech Stack: </h3>
